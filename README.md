@@ -36,4 +36,4 @@ Currently exploring the worlds of **Data Analytics, Data Engineering, and AI/ML*
 
 Not following a straight path. Just following curiosity.
 
-*Let's see where this goes.* ✨
+*Let's see where this goes* ✨
